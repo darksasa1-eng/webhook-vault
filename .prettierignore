@@ -1,0 +1,9 @@
+node_modules
+dist
+.vault
+.vault-*
+results
+test-results
+playwright-report
+package-lock.json
+docs/assets

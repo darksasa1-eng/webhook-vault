@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible capture, inspection, or replay problem
+title: "Bug: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system, Node.js version, and Vault version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Use synthetic data. Never include admin keys, capture URLs, credentials, or private payloads.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
